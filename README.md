@@ -4,8 +4,8 @@
 
 Olá! Meu nome é Arthur Santana, tenho 11 anos e sou estudante de programação.
 
-No momento, estou estudando HTML5, CSS3 e  JavaScript. No futuro, quero estudar React e Java.
+No momento, estou estudando HTML5, CSS3 e  JavaScript. No futuro, quero estudar React e Vue.
 
-Gosto muito de criar sites e fazer vários projetos!
+Estou estudando programação a 2 meses. Gosto muito de criar sites e fazer vários projetos!
 
 ![Linguagens mais usadas](https://github-stats-extended.vercel.app/api/top-langs/?username=aslarthur&layout=compact)
